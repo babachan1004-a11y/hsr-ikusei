@@ -1016,7 +1016,7 @@
     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3229200b1e9f12130f7e57105d61fbf4.png"
    },
    "set": {
-    "now": "天才4＋タイキヤン",
+    "now": "天才4＋千星シティ",
     "rec": "天才"
    },
    "main": {
@@ -1034,28 +1034,28 @@
     {
      "item": "速度",
      "target": 140.8,
-     "now": 133,
+     "now": 143,
      "unit": "",
      "g8": "140以上"
     },
     {
      "item": "会心率",
      "target": 90.2,
-     "now": 90.6,
+     "now": 82.6,
      "unit": "%",
      "g8": "90〜100%"
     },
     {
      "item": "会心ダメージ",
      "target": 156.9,
-     "now": 145.6,
+     "now": 147.5,
      "unit": "%",
      "g8": "150%"
     },
     {
      "item": "攻撃力",
      "target": 1926,
-     "now": 2144,
+     "now": 2165,
      "unit": "",
      "g8": "2000以上"
     }
@@ -1078,8 +1078,8 @@
     {
      "slot": "胴",
      "main": "会心率",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/82757931f032bb9f34ef125845ecabfd.png",
-     "hits": 2,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8bb402a3323471f0ef2554e27b77eefc.png",
+     "hits": 4,
      "rolls": 8
     },
     {
@@ -1092,15 +1092,15 @@
     {
      "slot": "オーブ",
      "main": "量子属性",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f9b82a568c19ea13c409d7cb7a1524a2.png",
-     "hits": 2,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/90e817859ed9560010e3471af7816df4.png",
+     "hits": 5,
      "rolls": 9
     },
     {
      "slot": "縄",
      "main": "EP",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/481f3f676f94e196c61d21d3ada0ad09.png",
-     "hits": 4,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1f92265d8335cb032b5b94da1e52db5f.png",
+     "hits": 3,
      "rolls": 8
     }
    ],
@@ -2540,7 +2540,7 @@
    "char": "遠坂凛",
    "text": "速度のサブステータスをあと8伸ばす",
    "reason": "靴を替えて速度は133になった。目標は140.8",
-   "done": false
+   "done": true
   },
   {
    "id": "t03",
