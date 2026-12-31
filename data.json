@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/30",
+ "updated": "2026/12/31",
  "teams": [
   {
    "name": "セイバー",
@@ -185,6 +185,32 @@
      "char": "霊砂",
      "role": "耐久",
      "policy": "速度は154でよい。撃破特効をあと34.5%。使うなら光円錐をLv80に。"
+    }
+   ]
+  },
+  {
+   "name": "鏡流",
+   "note": "アサギの比較でいちばん強かった4人（Ver3.4時点）。Game8も2026/12/15の更新で同じ4人を最適としている。トリビーがいないときの代わりはルアン・メェイ、サンデーの代わりは花火。ヒアンシーは愉悦・黄泉・キャストリス・長夜月編成と取り合いになる。アサギの評価では、鏡流の火力は最新のアタッカーより一段下。",
+   "members": [
+    {
+     "char": "鏡流",
+     "role": "主力",
+     "policy": "HP・会心は目安に届いている。残りは速度で、サンデーより少し速くする。攻撃力は伸ばさなくてよい。"
+    },
+    {
+     "char": "サンデー",
+     "role": "サポート",
+     "policy": "鏡流のすぐ後に動かして、もう一度行動させる。速度は134以上で、鏡流より少し遅く。"
+    },
+    {
+     "char": "トリビー",
+     "role": "サポート・サブ火力",
+     "policy": "光円錐がLv1なので、まずここを上げる。遺物は詩人4に替えて会心率を伸ばすのが無難。"
+    },
+    {
+     "char": "ヒアンシー",
+     "role": "耐久",
+     "policy": "鏡流の強化状態を保つ要。符玄やフォフォに替えると火力が3割近く落ちる。"
     }
    ]
   }
@@ -1073,7 +1099,7 @@
      "main": "攻撃",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/31d53ec6976bb3ed84078e9cc57e5ae7.png",
      "hits": 5,
-     "rolls": 8
+     "rolls": 9
     },
     {
      "slot": "胴",
@@ -2515,6 +2541,326 @@
     "o": "階差宇宙・永遠の喜劇",
     "oset": "鋳煉宮"
    }
+  },
+  {
+   "name": "鏡流",
+   "element": "ice",
+   "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2d2136b191c57e4e96662a1bf05fed84.png",
+   "cone": {
+    "now": "この身は剣なり Lv80 重畳1（モチーフ）",
+    "rec": "モチーフのままでよい。さらに上は「前途燃やす血の如き炎」だけ",
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0ede10c91c8d6b8623a348780ab4c6e1.png"
+   },
+   "set": {
+    "now": "学者4＋静謐な拾骨地",
+    "rec": "学者4＋静謐な拾骨地（今の装備と同じ）"
+   },
+   "main": {
+    "now": "HP%／速度／HP%／HP%",
+    "rec": "HP%／速度／氷属性ダメ／HP%",
+    "note": "オーブはHP%でもよい。氷属性ダメとの差は約3%"
+   },
+   "subs": "速度（サンデーより少し速く）→ 会心率30% → HP%・会心ダメ（HP%優先）",
+   "source": {
+    "label": "アサギゲームズ 鏡流最新育成解説",
+    "url": "https://www.youtube.com/watch?v=RdHVjWWMrRk",
+    "age": "1年前の動画（Ver3.4）",
+    "trust": "高"
+   },
+   "targets": [
+    {
+     "item": "HP",
+     "target": 6800,
+     "now": 7397,
+     "unit": "",
+     "g8": "6500以上"
+    },
+    {
+     "item": "会心率",
+     "target": 30,
+     "now": 29.8,
+     "unit": "%",
+     "g8": "30%（サンデー編成）",
+     "memo": "強化状態の+50%とサンデーの+20%で、戦闘中はほぼ100%"
+    },
+    {
+     "item": "会心ダメージ",
+     "target": 110,
+     "now": 156.5,
+     "unit": "%",
+     "memo": "目安は110〜130%"
+    },
+    {
+     "item": "速度",
+     "target": 144,
+     "now": 138,
+     "unit": "",
+     "g8": "135以上",
+     "memo": "サンデー（今143）より速くするための値。サンデーを遅くすれば下げてよい（最低134）"
+    }
+   ],
+   "relics": [
+    {
+     "slot": "頭",
+     "main": "HP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ea1df78e29923713a7e89efbd000e589.png",
+     "hits": 4,
+     "rolls": 9
+    },
+    {
+     "slot": "手",
+     "main": "攻撃",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f1b047492331e6dd419dfef3a4ee46b1.png",
+     "hits": 3,
+     "rolls": 8
+    },
+    {
+     "slot": "胴",
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4c9bfc578292195fac67954b67fa0d93.png",
+     "hits": 5,
+     "rolls": 8
+    },
+    {
+     "slot": "脚",
+     "main": "速度",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ba8dc9e2284ce967ae10d577e474a22d.png",
+     "hits": 3,
+     "rolls": 8
+    },
+    {
+     "slot": "オーブ",
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/95734209f5531b251ad6a673b0f942e3.png",
+     "hits": 2,
+     "rolls": 8
+    },
+    {
+     "slot": "縄",
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3b6e16689d0a2fb31beb18d9605a1945.png",
+     "hits": 2,
+     "rolls": 8
+    }
+   ],
+   "useful": [
+    51,
+    52,
+    32,
+    53
+   ],
+   "farm": {
+    "t": "迷識の路",
+    "tset": "学者",
+    "o": "階差宇宙・止まぬ紛争",
+    "oset": "拾骨地"
+   }
+  },
+  {
+   "name": "サンデー",
+   "element": "imaginary",
+   "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e1e8347dcbcd40bb93f7624179ac0159.png",
+   "cone": {
+    "now": "大地より天を目指して Lv80 重畳1（モチーフ）",
+    "rec": "モチーフが第一候補（今の装備）",
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7efdc9103df0ad1b8a74b08e20d66fdd.png"
+   },
+   "set": {
+    "now": "司祭4＋ルサカ",
+    "rec": "司祭4＋折れた竜骨",
+    "note": "ルサカの攻撃力バフは、HPで火力が決まる鏡流には効かない"
+   },
+   "main": {
+    "now": "会心ダメ／速度／攻撃%／EP回復効率",
+    "rec": "会心ダメ／速度／自由／EP"
+   },
+   "subs": "速度134以上（アタッカーより少し遅く）→ 会心ダメ → 耐久系",
+   "source": {
+    "label": "アサギゲームズ サンデー最新性能解説",
+    "url": "https://www.youtube.com/watch?v=k3NRSFrpq_g",
+    "age": "1年前の動画（Ver3.4）",
+    "trust": "高"
+   },
+   "targets": [
+    {
+     "item": "速度",
+     "target": 134,
+     "now": 143,
+     "unit": "",
+     "g8": "134",
+     "memo": "鏡流（今138）より少し遅いのが理想。今は速すぎる"
+    },
+    {
+     "item": "会心ダメージ",
+     "target": 180,
+     "now": 216.2,
+     "unit": "%",
+     "memo": "Game8の目安。アサギは数値を出していない"
+    }
+   ],
+   "relics": [
+    {
+     "slot": "頭",
+     "main": "HP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/399407d9c7fb5d62fb452a67e364ab75.png",
+     "hits": 3,
+     "rolls": 8
+    },
+    {
+     "slot": "手",
+     "main": "攻撃",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/cf2b944cfe4fcd34b2d2f0897416bb39.png",
+     "hits": 4,
+     "rolls": 8
+    },
+    {
+     "slot": "胴",
+     "main": "会心ダメ",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a3e074b91befb9e8020c4ed0626ef183.png",
+     "hits": 2,
+     "rolls": 8
+    },
+    {
+     "slot": "脚",
+     "main": "速度",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5cb570846bb65ada3b01a80528e0e83a.png",
+     "hits": 3,
+     "rolls": 8
+    },
+    {
+     "slot": "オーブ",
+     "main": "攻撃%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/195131207cd3300c7f3cdc7d7d51ea8f.png",
+     "hits": 5,
+     "rolls": 8
+    },
+    {
+     "slot": "縄",
+     "main": "EP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4cec5509ee5679102f558cd6e59695ce.png",
+     "hits": 2,
+     "rolls": 8
+    }
+   ],
+   "useful": [
+    51,
+    53
+   ],
+   "farm": {
+    "t": "迷識の路",
+    "tset": "司祭",
+    "o": "階差宇宙・渦巻く罪",
+    "oset": "竜骨"
+   }
+  },
+  {
+   "name": "トリビー",
+   "element": "quantum",
+   "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/22da60296b5f861a541e0704a000690c.png",
+   "cone": {
+    "now": "ダンス！ダンス！ダンス！ Lv1 重畳2",
+    "rec": "モチーフ「もしも時が花だったら」。なければダンス重畳5か輪契重畳5",
+    "note": "Lv1のまま。まずLv80に上げる",
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0d8e245de71d08aad3db1987ecdc52d1.png"
+   },
+   "set": {
+    "now": "鷹4＋ウェンワーク",
+    "rec": "詩人4＋静謐な拾骨地",
+    "note": "鷹4＋ダンスは速度136以上が前提の上級者向け。詩人4は速度95未満を保つ"
+   },
+   "main": {
+    "now": "HP%／速度／HP%／EP回復効率",
+    "rec": "会心率か会心ダメ／HP%／HP%／EP",
+    "note": "靴が速度でよいのは鷹4のときだけ"
+   },
+   "subs": "会心率（詩人4なら画面68%で戦闘中100%）→ 会心ダメ・HP%",
+   "source": {
+    "label": "アサギゲームズ トリビー最新育成解説",
+    "url": "https://www.youtube.com/watch?v=RdjImMBFTng",
+    "age": "1年前の動画",
+    "trust": "高"
+   },
+   "targets": [
+    {
+     "item": "会心率",
+     "target": 68,
+     "now": 41.3,
+     "unit": "%",
+     "g8": "68%",
+     "memo": "詩人4＋ダンスの行。詩人4で戦闘中に+32%"
+    },
+    {
+     "item": "会心ダメージ",
+     "target": 151.1,
+     "now": 109.3,
+     "unit": "%",
+     "g8": "160%以上",
+     "memo": "詩人4＋ダンスの行"
+    },
+    {
+     "item": "HP",
+     "target": 4633,
+     "now": 3288,
+     "unit": "",
+     "g8": "5000以上",
+     "memo": "詩人4＋ダンスの行"
+    }
+   ],
+   "relics": [
+    {
+     "slot": "頭",
+     "main": "HP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5ad5a83e32c50d330a8ec14f12921f44.png",
+     "hits": 6,
+     "rolls": 9
+    },
+    {
+     "slot": "手",
+     "main": "攻撃",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/9081093bcb3d87b92b7d8166390a4d17.png",
+     "hits": 1,
+     "rolls": 8
+    },
+    {
+     "slot": "胴",
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4bcf777cd408f11674e5af87208dda02.png",
+     "hits": 2,
+     "rolls": 8
+    },
+    {
+     "slot": "脚",
+     "main": "速度",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f74e7b2695c2d1cc64330709757755d6.png",
+     "hits": 3,
+     "rolls": 8
+    },
+    {
+     "slot": "オーブ",
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/038d07660e27e222d1c6d946ab5beb43.png",
+     "hits": 0,
+     "rolls": 8
+    },
+    {
+     "slot": "縄",
+     "main": "EP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/aab2b4122fb5222fb1e36a4da22d4cd4.png",
+     "hits": 4,
+     "rolls": 8
+    }
+   ],
+   "useful": [
+    52,
+    53,
+    32
+   ],
+   "farm": {
+    "t": "弦歌の路",
+    "tset": "詩人",
+    "o": "階差宇宙・止まぬ紛争",
+    "oset": "拾骨地"
+   }
   }
  ],
  "todos": [
@@ -2692,6 +3038,38 @@
    "char": "緋英",
    "text": "会心率を60%程度まで下げ、余った分を会心ダメージに回す",
    "reason": "爻光のモチーフで戦闘中に会心率+10%されるので、今の65.7%だと約5.7%あふれる。遺物を替えるついでに、会心率より会心ダメが多いサブを優先",
+   "done": false
+  },
+  {
+   "id": "t23",
+   "order": 18,
+   "char": "トリビー",
+   "text": "光円錐「ダンス！ダンス！ダンス！」をLv80にする",
+   "reason": "鏡流編成用。今はLv1。アーチャー編成と同時に使わないなら、花火が持つLv70・重畳5を借りるのが早い",
+   "done": false
+  },
+  {
+   "id": "t24",
+   "order": 19,
+   "char": "鏡流／サンデー",
+   "text": "鏡流の速度をサンデーより少し速くする",
+   "reason": "今は鏡流138・サンデー143で順番が逆。サンデーが後に動くほうが鏡流の行動回数が増える。鏡流を6上げるか、サンデーを134以上のまま下げる",
+   "done": false
+  },
+  {
+   "id": "t25",
+   "order": 20,
+   "char": "サンデー",
+   "text": "オーナメントをルサカから折れた竜骨に替える",
+   "reason": "鏡流は攻撃力バフの恩恵がない。シューレンの計算で約1.8%アップ。オーブを速度サブなしにすれば、サンデーの速度も約139まで下がる",
+   "done": false
+  },
+  {
+   "id": "t26",
+   "order": 21,
+   "char": "トリビー",
+   "text": "遺物を鷹4から詩人4に替える",
+   "reason": "鷹4＋ダンスは速度136が最低ラインで、今は130。詩人4なら速度がいらず、会心率が戦闘中に+32%される",
    "done": false
   }
  ],
