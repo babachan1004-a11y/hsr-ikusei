@@ -345,13 +345,13 @@
     {
      "item": "会心率",
      "target": 100,
-     "now": 94.8,
+     "now": 94.5,
      "unit": "%"
     },
     {
      "item": "会心ダメージ",
      "target": 119.6,
-     "now": 121.9,
+     "now": 123.8,
      "unit": "%"
     },
     {
@@ -956,14 +956,14 @@
     {
      "item": "会心率",
      "target": 100,
-     "now": 94.3,
+     "now": 94.6,
      "unit": "%",
      "g8": "90%以上"
     },
     {
      "item": "会心ダメージ",
      "target": 130,
-     "now": 127.1,
+     "now": 127.7,
      "unit": "%",
      "g8": "120%以上",
      "memo": "理想は147.2%"
@@ -989,7 +989,7 @@
      "main": "攻撃",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/31d53ec6976bb3ed84078e9cc57e5ae7.png",
      "hits": 5,
-     "rolls": 9
+     "rolls": 8
     },
     {
      "slot": "胴",
@@ -1871,26 +1871,26 @@
     {
      "item": "会心率",
      "target": 65,
-     "now": 64.9,
+     "now": 63.6,
      "unit": "%",
      "memo": "戦闘中に+35%される"
     },
     {
      "item": "会心ダメージ",
      "target": 186.1,
-     "now": 175.4,
+     "now": 169.5,
      "unit": "%"
     },
     {
      "item": "HP",
      "target": 6771.9,
-     "now": 7655,
+     "now": 7693,
      "unit": ""
     },
     {
      "item": "速度",
      "target": 110.5,
-     "now": 110,
+     "now": 103,
      "unit": "",
      "memo": "117あれば記憶3人でほぼ確定2回行動"
     }
@@ -1928,8 +1928,8 @@
      "slot": "オーブ",
      "main": "HP%",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1423eee1e4fe1b518418a712bd752c92.png",
-     "hits": 3,
-     "rolls": 9
+     "hits": 2,
+     "rolls": 8
     },
     {
      "slot": "縄",
@@ -2064,16 +2064,16 @@
    "element": "lightning",
    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ff5ba32ea2112bfd6d5256ab3275f153.png",
    "cone": {
-    "now": "タケタケ冒険記 Lv80 重畳2（愉悦用）",
+    "now": "ピンク色の明日へ Lv80 重畳5",
     "rec": "キュレネのモチーフ、または開拓者専用の「ピンクの明日へ」（無料で重畳5にできる）",
-    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png"
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4ffd8088d250f34e4a06e54453546f21.png"
    },
    "set": {
-    "now": "卜者4＋千星シティ（愉悦用）",
+    "now": "司祭2＋メッセンジャー2＋神悟の樹庭（記憶用）",
     "rec": "トンネルは救世主。長夜月編成のオーナメントはピノコニー"
    },
    "main": {
-    "now": "会心率／速度／攻撃力%／攻撃力%",
+    "now": "会心ダメ／速度／HP%／EP回復効率",
     "rec": "会心ダメ／速度／与ダメか攻撃%／EPか攻撃%"
    },
    "subs": "速度と会心ダメだけ見ればよい。速度は134か160",
@@ -2087,13 +2087,13 @@
     {
      "item": "速度",
      "target": 160,
-     "now": 159,
+     "now": 165,
      "unit": ""
     },
     {
      "item": "会心ダメージ",
      "target": 239.9,
-     "now": 63.3,
+     "now": 229.2,
      "unit": "%",
      "memo": "「ピンクの明日へ」の行。今は愉悦用の装備の値"
     }
@@ -2102,43 +2102,43 @@
     {
      "slot": "頭",
      "main": "HP",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1d879fed4e91e27a28516f9455208322.png",
-     "hits": 1,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/399407d9c7fb5d62fb452a67e364ab75.png",
+     "hits": 5,
      "rolls": 8
     },
     {
      "slot": "手",
      "main": "攻撃",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a42d973db0e4d973da92249638e08e7b.png",
-     "hits": 2,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0a32e2aa59a55be381df73409114b753.png",
+     "hits": 3,
      "rolls": 8
     },
     {
      "slot": "胴",
-     "main": "会心率",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3c513ff02dc35d9d5d00e5967660b6da.png",
-     "hits": 1,
-     "rolls": 8
+     "main": "会心ダメ",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/70f638cd5ae9341e9d929630ad6514de.png",
+     "hits": 4,
+     "rolls": 9
     },
     {
      "slot": "脚",
      "main": "速度",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea5e3ee974910940b3e22ffa87ebc49e.png",
-     "hits": 0,
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5cb570846bb65ada3b01a80528e0e83a.png",
+     "hits": 2,
      "rolls": 8
     },
     {
      "slot": "オーブ",
-     "main": "攻撃%",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cb8607c52cdf0ae9c3a86b7ff27085d0.png",
-     "hits": 2,
-     "rolls": 9
+     "main": "HP%",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0b65a33cd96979722586a2b32963e80e.png",
+     "hits": 3,
+     "rolls": 8
     },
     {
      "slot": "縄",
-     "main": "攻撃%",
-     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/411218cb3709895494728469b0a463d1.png",
-     "hits": 3,
+     "main": "EP",
+     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2a8c321b1e60ba62c909f1504246ff5c.png",
+     "hits": 0,
      "rolls": 9
     }
    ],
@@ -2571,14 +2571,14 @@
     {
      "item": "HP",
      "target": 6800,
-     "now": 7397,
+     "now": 7449,
      "unit": "",
      "g8": "6500以上"
     },
     {
      "item": "会心率",
      "target": 30,
-     "now": 29.8,
+     "now": 34.3,
      "unit": "%",
      "g8": "30%（サンデー編成）",
      "memo": "強化状態の+50%とサンデーの+20%で、戦闘中はほぼ100%"
@@ -2586,14 +2586,14 @@
     {
      "item": "会心ダメージ",
      "target": 110,
-     "now": 156.5,
+     "now": 177.9,
      "unit": "%",
      "memo": "目安は110〜130%"
     },
     {
      "item": "速度",
      "target": 144,
-     "now": 138,
+     "now": 147,
      "unit": "",
      "g8": "135以上",
      "memo": "サンデー（今143）より速くするための値。サンデーを遅くすれば下げてよい（最低134）"
@@ -2611,7 +2611,7 @@
      "slot": "手",
      "main": "攻撃",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f1b047492331e6dd419dfef3a4ee46b1.png",
-     "hits": 3,
+     "hits": 6,
      "rolls": 8
     },
     {
@@ -2625,15 +2625,15 @@
      "slot": "脚",
      "main": "速度",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ba8dc9e2284ce967ae10d577e474a22d.png",
-     "hits": 3,
+     "hits": 6,
      "rolls": 8
     },
     {
      "slot": "オーブ",
      "main": "HP%",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/95734209f5531b251ad6a673b0f942e3.png",
-     "hits": 2,
-     "rolls": 8
+     "hits": 6,
+     "rolls": 9
     },
     {
      "slot": "縄",
@@ -2758,7 +2758,7 @@
    "element": "quantum",
    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/22da60296b5f861a541e0704a000690c.png",
    "cone": {
-    "now": "ダンス！ダンス！ダンス！ Lv1 重畳2",
+    "now": "ダンス！ダンス！ダンス！ Lv80 重畳2",
     "rec": "モチーフ「もしも時が花だったら」。なければダンス重畳5か輪契重畳5",
     "note": "Lv1のまま。まずLv80に上げる",
     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0d8e245de71d08aad3db1987ecdc52d1.png"
@@ -2792,7 +2792,7 @@
     {
      "item": "会心ダメージ",
      "target": 151.1,
-     "now": 109.3,
+     "now": 98.3,
      "unit": "%",
      "g8": "160%以上",
      "memo": "詩人4＋ダンスの行"
@@ -2800,7 +2800,7 @@
     {
      "item": "HP",
      "target": 4633,
-     "now": 3288,
+     "now": 5216,
      "unit": "",
      "g8": "5000以上",
      "memo": "詩人4＋ダンスの行"
@@ -2825,8 +2825,8 @@
      "slot": "胴",
      "main": "HP%",
      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4bcf777cd408f11674e5af87208dda02.png",
-     "hits": 2,
-     "rolls": 8
+     "hits": 0,
+     "rolls": 9
     },
     {
      "slot": "脚",
@@ -3046,7 +3046,7 @@
    "char": "トリビー",
    "text": "光円錐「ダンス！ダンス！ダンス！」をLv80にする",
    "reason": "鏡流編成用。今はLv1。アーチャー編成と同時に使わないなら、花火が持つLv70・重畳5を借りるのが早い",
-   "done": false
+   "done": true
   },
   {
    "id": "t24",
@@ -3054,7 +3054,7 @@
    "char": "鏡流／サンデー",
    "text": "鏡流の速度をサンデーより少し速くする",
    "reason": "今は鏡流138・サンデー143で順番が逆。サンデーが後に動くほうが鏡流の行動回数が増える。鏡流を6上げるか、サンデーを134以上のまま下げる",
-   "done": false
+   "done": true
   },
   {
    "id": "t25",
